@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f8f6">
+  <title>Carewell Clinic | Healthcare, made personal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="#home" class="brand">
+        <span class="brand-icon">✚</span>
+        <span class="brand-name">
+            EveryWell
+            <small>H O S P I T A L</small>
+        </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+        <a href="#home" class="active">Home</a>
+        <a href="#services">Services</a>
+        <a href="#doctors">Doctors</a>
+    </nav>
+
+    <div class="header-right">
+        <div class="emergency-info">
+            <span>☎</span>
+            <div>
+                <small>24/7 Emergency</small>
+                <strong>+1 (123) 456-7890</strong>
+            </div>
+        </div>
+
+        <a href="#doctors" class="header-book-btn">
+            Book Appointment
+        </a>
+    </div>
+</header>
+
+ <main>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <h1>
+            Advanced Care,<br>
+            A Healthier Tomorrow.
+        </h1>
+
+        <p>
+            Compassionate care. Advanced technology.
+            <br>
+            Better health for a better tomorrow.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#doctors" class="primary-btn">
+                <span>▦</span> Book Appointment
+            </a>
+
+            <a href="#about" class="video-btn">
+                <span class="play-circle">▶</span>
+                Discover Carewell
+            </a>
+        </div>
+    </div>
+
+</section>
+
+<section class="features" id="services">
+
+    <div class="feature-card">
+        <div class="feature-icon">♙</div>
+        <div>
+            <h3>Expert Doctors</h3>
+            <p>Experienced specialists providing the best care.</p>
+        </div>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">♡</div>
+        <div>
+            <h3>Advanced Care</h3>
+            <p>Modern technology for accurate diagnosis.</p>
+        </div>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">◷</div>
+        <div>
+            <h3>24/7 Services</h3>
+            <p>Round-the-clock care whenever you need it.</p>
+        </div>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">♡</div>
+        <div>
+            <h3>Patient First</h3>
+            <p>Compassionate care focused on you.</p>
+        </div>
+    </div>
+
+</section>
+    
+    <section class="doctors-section" id="doctors">
+      <div class="section-wrap">
+        <div class="doctors-heading">
+          <div><div class="section-kicker">MEET YOUR CARE TEAM</div><h2>Experts in care.<br><em>Partners in health.</em></h2></div>
+          <p>Get to know the people behind your care. Explore our specialists and find the right fit for your needs.</p>
+        </div>
+        <div class="doctor-stage" id="doctorStage">
+          <div class="doctor-photo-wrap"><img id="doctorPhoto" src="" alt="Doctor portrait"><div class="photo-label">CAREWELL MEDICAL TEAM</div></div>
+          <div class="doctor-info">
+            <div class="doctor-count"><span id="doctorIndex">01</span> <i>/</i> <span id="doctorTotal">04</span></div>
+            <div class="doctor-specialty" id="doctorSpecialty"></div>
+            <h3 id="doctorName"></h3>
+            <p class="doctor-bio" id="doctorBio"></p>
+            <div class="doctor-meta"><div><small>EXPERIENCE</small><strong id="doctorExperience"></strong></div><div><small>CONSULTATION</small><strong id="doctorFee"></strong></div></div>
+            <div class="doctor-controls"><div class="arrow-controls"><button id="prevDoctor" aria-label="Previous doctor">←</button><button id="nextDoctor" aria-label="Next doctor">→</button></div><button class="button button-primary" id="bookDoctor">Book appointment <span>↗</span></button></div>
+          </div>
+        </div>
+        <div class="doctor-dots" id="doctorDots" aria-label="Choose a doctor"></div>
+      </div>
+    </section>
+
+    <section class="appointment-section section-wrap" id="appointment">
+      <div class="appointment-heading"><div><div class="section-kicker">YOUR NEXT STEP</div><h2>Your care, <em>at a glance.</em></h2></div><p>Appointment requests you make on this device will appear here.</p></div>
+      <div id="appointmentContent" class="appointment-content">
+        <div class="empty-appointment"><span>＋</span><div><h3>No appointments yet</h3><p>When you book a visit, its details will show up here.</p></div><a class="button button-primary" href="#doctors">Find a doctor <span>↗</span></a></div>
+      </div>
+      <div class="care-banner"><div><span class="section-kicker">WE'RE HERE WHEN YOU NEED US</span><h2>Small steps today.<br><em>Healthier days ahead.</em></h2></div><a class="button button-light" href="#doctors">Choose a specialist <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">✚</span><span>carewell<span class="brand-dot">.</span></span></a><p>Thoughtful care for every chapter of life.</p><span>© 2026 Carewell Clinic. Demo website.</span></footer>
+
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true">
+    <section class="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close booking form">×</button>
+      <div class="section-kicker">LET'S GET YOU THE CARE YOU NEED</div>
+      <h2 id="modalTitle">Book an <em>appointment.</em></h2>
+      <p class="modal-intro">Share a few details and we'll prepare your appointment request.</p>
+      <form id="bookingForm" novalidate>
+        <label>Full name<input type="text" id="patientName" placeholder="Enter your full name" required minlength="2"></label>
+        <div class="form-row">
+          <label>Email address<input type="email" id="patientEmail" placeholder="you@example.com" required></label>
+          <label>Phone number<input type="tel" id="patientPhone" placeholder="10-digit number" required pattern="[0-9+\-\s]{10,15}"></label>
+        </div>
+        <label>Choose a doctor<select id="doctorSelect" required></select></label>
+        <div class="form-row">
+          <label>Preferred date<input type="date" id="appointmentDate" required></label>
+          <label>Preferred time<select id="appointmentTime" required><option value="">Select a time</option><option>09:00 AM</option><option>10:30 AM</option><option>12:00 PM</option><option>02:00 PM</option><option>03:30 PM</option><option>05:00 PM</option></select></label>
+        </div>
+        <label>Reason for visit<textarea id="visitReason" rows="3" placeholder="Briefly tell us what you'd like help with"></textarea></label>
+        <p class="form-error" id="formError" role="alert"></p>
+        <button class="button button-primary submit-button" id="submitBooking" type="submit">Request appointment <span>↗</span></button>
+        <p class="form-disclaimer">Demo only: this form saves your request in this browser. It does not contact a clinic.</p>
+      </form>
+      <div class="booking-success" id="bookingSuccess" hidden><span class="success-check">✓</span><h3>Request saved!</h3><p>Your appointment request is now visible on the home page under “Your care, at a glance.”</p><button class="button button-primary" id="viewAppointment">View appointment <span>↗</span></button></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
